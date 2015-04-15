@@ -13,7 +13,9 @@ Config slicer workflow: See https://genologics.zendesk.com/entries/63401195-Mana
 
     java -jar config-slicer-3.0.17.jar -o example -s sandbox-lims.sequencing.uio.no -u apiuser -p `cat ~/.apiuser-pw` -m manifest-20150415-evaluation-workflow.txt
 
-* Edit the manifest file in a text editor (vim) and remove everything except the configuration to be copied. If you leave something in that already exists in the destination, it will be ????TODO.
+* Edit the manifest file in a text editor (vim) and remove everything except the configuration to be copied. If you leave something in that already exists in the destination, this will happen:
+- If it is unchanged, the import will succeed
+- If it is modified, the import will either fail, or if given the `importAndOverwrite` option it will update the element in question
 
 * Export the configuration to an XML file: Replace the same options as above + set the name of the XML file to today's date:
 
