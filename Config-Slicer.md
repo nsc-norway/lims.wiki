@@ -19,7 +19,7 @@ Config slicer workflow: See https://genologics.zendesk.com/entries/63401195-Mana
 
     `java -jar config-slicer-3.0.17.jar -o export -s sandbox-lims.sequencing.uio.no -u apiuser -p `cat ~/.apiuser-pw` -m manifest-20150415-evaluation-workflow.txt -k config-20150415.xml`
 
-* Copy the XML file to the destination server(s) you want to configure
-
-
+* Copy the XML file to the destination server(s) you want to configure (do the following for each destination server)
+* Log on to the destination server
+* Get ready `sudo -u glsjboss -i` and `cd /opt/gls/clarity/tools/config-slicer/`
 
