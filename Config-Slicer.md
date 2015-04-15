@@ -9,8 +9,14 @@ Config slicer workflow: See https://genologics.zendesk.com/entries/63401195-Mana
 
     `cd /opt/gls/clarity/tools/config-slicer/`
 
-* Generate a manifest file. This gives you options of what to export. Name it (-m option) with `manifest-YYYYDDMM-comment.txt`.
+* Generate a manifest file. This gives you options of what to export. Name it (-m option) with `manifest-YYYYDDMM-comment.txt`. Change the server hostname, username, password and manifest name as appropriate (seems like you have to put the password on the command line. Clear the history of glsjboss afterward, or use the apiuser password, not your own)
 
-    `java -jar config-slicer-3.0.17.jar -o example -s localhost -u paalmbj -p YourPassw0rd -m manifest-20150415-evaluation-workflow.txt`
+    `java -jar config-slicer-3.0.17.jar -o example -s sandbox-lims.sequencing.uio.no -u paalmbj -p YourPassw0rd -m manifest-20150415-evaluation-workflow.txt`
+
+* Edit the manifest file in a text editor (vim) and remove everything except the configuration to be copied. If you leave something in that already exists in the destination, it will be ????TODO.
+
+* Export the configuration to an XML file: Replace the same options as above + set the name of the XML file to today's date:
+
+    `java -jar config-slicer-3.0.17.jar -o export -s sandbox-lims.sequencing.uio.no -u paalmbj -p C2vCQ+w48Jm -m manifest-20150415-evaluation-workflow.txt -k config-20150415.xml`
 
 
