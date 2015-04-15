@@ -32,5 +32,5 @@ java -jar config-slicer-<version>.jar -o importAndOverwrite -k <configuration-pa
 </code>
 The second command updates any existing objects with the ones in the configuration file, whereas the first command terminates if there is a conflict.
 
-* Save the log file as a record ''mv configslicer.log configslicer-20150415.log''.
+* Save the log file as a record `mv configslicer.log configslicer-20150415.log`.
 
