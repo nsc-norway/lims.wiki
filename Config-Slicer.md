@@ -22,4 +22,15 @@ Config slicer workflow: See https://genologics.zendesk.com/entries/63401195-Mana
 * Copy the XML file to the destination server(s) you want to configure (do the following for each destination server)
 * Log on to the destination server
 * Get ready `sudo -u glsjboss -i` and `cd /opt/gls/clarity/tools/config-slicer/`
+* This is the command in the genologics docs, but replacing the user with the apiuser and the password stored in the file:
+<code>
+java -jar config-slicer-<version>.jar -k <configuration-package-file>.xml -o import -s <server> -u apiuser -p `cat ~/.apiuser-pw`
+
+- or -
+
+java -jar config-slicer-<version>.jar -o importAndOverwrite -k <configuration-package-file>.xml -s <server> -u apiuser -p `cat ~/.apiuser-pw`
+</code>
+The second command updates any existing objects with the ones in the configuration file, whereas the first command terminates if there is a conflict.
+
+* Save the log file as a record ''mv configslicer.log configslicer-20150415.log''.
 
