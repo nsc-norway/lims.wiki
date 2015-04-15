@@ -1,3 +1,3 @@
 Wiki for LIMS procedures.
 
-[Config Slicer]
+[[Config Slicer]]
