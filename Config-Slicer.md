@@ -34,3 +34,4 @@ The second command updates any existing objects with the ones in the configurati
 
 * Save the log file as a record `mv configslicer.log configslicer-20150415.log`.
 
+Reminder: also copy any scripts if applicable.
