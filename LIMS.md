@@ -6,6 +6,7 @@ ous-lims:
     lims: 20150512
 
 offline processing:
-genologics: 20150512
-pipeline: (not fixed yet)
+
+    genologics: 20150512
+    pipeline: (not fixed yet)
 
